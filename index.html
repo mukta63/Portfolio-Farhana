@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal-Portfolio</title>
+    <link rel="stylesheet" href="src/output.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+   
+  </head>
+  <body class="font-poppins bg-gray-400">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full z-10">
+      <div class="container mx-auto px-4">
+        <div class="flex justify-between items-center py-4">
+          <!-- Logo -->
+          <a href="#" class="text-2xl font-bold text-primary">
+            Farhana Akter<span class="text-secondary">Mukta</span>
+          </a>
+
+          <!-- Desktop Menu -->
+          <div class="hidden md:flex space-x-8">
+        <a class='block text-gray-700 hover:text-primary transition duration-300' href='/'>Home</a
+          >
+          <a class='block text-gray-700 hover:text-primary transition duration-300' href='about.html'>About</a
+          >
+          <a class='block text-gray-700 hover:text-primary transition duration-300' href='portfolio.html'>Portfolio</a
+          >
+          <a class='block text-gray-700 hover:text-primary transition duration-300' href='service.html'>Services</a
+          >
+          <a class='block text-gray-700 hover:text-primary transition duration-300' href='contact.html'>Contact</a
+          >
+          </div>
+
+          <!-- Mobile Hamburger -->
+          <button
+            id="menu-btn"
+            class="md:hidden text-gray-700 focus:outline-none"
+          >
+            <i class="fas fa-bars text-xl"></i>
+          </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div
+          id="mobile-menu"
+          class="hidden md:hidden flex-col space-y-4 mt-4 bg-white shadow-md rounded-lg p-4"
+        >
+          
+        </div>
+      </div>
+    </nav>
+
+    <!-- Home Page -->
+    <section
+      id="home"
+      class="pt-40 pb-16 bg-sky-300 from-blue-50 to-indigo-50"
+    >
+      <div class="container mx-auto px-4">
+        <div class="flex flex-col md:flex-row items-center justify-between">
+          <div class="md:w-1/2 mb-10 md:mb-0">
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+              Hi, I'm <span class="text-primary">FarhaNa Akter Mukta</span>
+            </h1>
+            <h2 class="text-2xl md:text-3xl text-shadow-purple-500 mb-6">
+              Professional Web Developer
+            </h2>
+            <p class="text-gray-600 mb-8">
+              I create beautiful, functional websites that help businesses grow
+              and succeed in the digital world.
+            </p>
+            <div class="flex space-x-4">
+              <a
+                href="#portfolio"
+                class="bg-primary text-white px-6 py-3 rounded-lg shadow-md hover:bg-secondary transition duration-300"
+                >View My Work</a
+              >
+              <a
+                href="#contact"
+                class="border border-primary text-primary px-6 py-3 rounded-lg hover:bg-primary hover:text-white transition duration-300"
+                >Contact Me</a
+              >
+            </div>
+          </div>
+          <div class="md:w-1/2 flex justify-center">
+            <div class="relative">
+              <div
+                class="w-64 h-64 md:w-80 md:h-80 bg-gray-400 from-primary to-secondary rounded-full flex items-center justify-center"
+              >
+                <img
+                  src="profile.png"
+                  alt="John Doe"
+                  class="w-60 h-60 md:w-72 md:h-72 rounded-full object-cover border-4 border-white"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-bold text-gray-800 mb-4">
+            My Mission & Vision
+          </h2>
+          <div class="w-20 h-1 bg-primary mx-auto"></div>
+        </div>
+
+        <div class="flex flex-col md:flex-row gap-8">
+          <div class="md:w-1/2 bg-blue-50 p-8 rounded-lg shadow-md">
+            <div class="flex items-center mb-4">
+              <div
+                class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white mr-4"
+              >
+                <i class="fas fa-bullseye text-xl"></i>
+              </div>
+              <h3 class="text-2xl font-bold text-gray-800">My Mission</h3>
+            </div>
+            <p class="text-gray-600">
+              To deliver high-quality, innovative web solutions that exceed
+              client expectations and help them achieve their business goals
+              through effective digital strategies and cutting-edge
+              technologies.
+            </p>
+          </div>
+
+          <div class="md:w-1/2 bg-indigo-50 p-8 rounded-lg shadow-md">
+            <div class="flex items-center mb-4">
+              <div
+                class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center text-white mr-4"
+              >
+                <i class="fas fa-eye text-xl"></i>
+              </div>
+              <h3 class="text-2xl font-bold text-gray-800">My Vision</h3>
+            </div>
+            <p class="text-gray-600">
+              To become a leading web development expert recognized for creating
+              transformative digital experiences that make a positive impact on
+              businesses and users worldwide.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services List -->
+    <section class="py-16 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-bold text-gray-800 mb-4">My Services</h2>
+          <div class="w-20 h-1 bg-primary mx-auto"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div
+            class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300"
+          >
+            <div
+              class="w-16 h-16 bg-primary rounded-full flex items-center justify-center text-white mb-4"
+            >
+              <i class="fas fa-code text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold text-gray-800 mb-3">
+              Web Development
+            </h3>
+            <p class="text-gray-600">
+              Custom website development using modern technologies and
+              frameworks to create responsive, user-friendly websites.
+            </p>
+          </div>
+
+          <div
+            class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300"
+          >
+            <div
+              class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center text-white mb-4"
+            >
+              <i class="fas fa-paint-brush text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold text-gray-800 mb-3">UI/UX Design</h3>
+            <p class="text-gray-600">
+              Creating intuitive and visually appealing user interfaces that
+              enhance user experience and drive engagement.
+            </p>
+          </div>
+
+          <div
+            class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300"
+          >
+            <div
+              class="w-16 h-16 bg-accent rounded-full flex items-center justify-center text-white mb-4"
+            >
+              <i class="fas fa-shopping-cart text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold text-gray-800 mb-3">
+              E-commerce Solutions
+            </h3>
+            <p class="text-gray-600">
+              Building robust online stores with secure payment gateways and
+              inventory management systems.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Client Feedback -->
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-bold text-gray-800 mb-4">Client Feedback</h2>
+          <div class="w-20 h-1 bg-primary mx-auto"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+            <div class="flex items-center mb-4">
+              <img
+                src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+                alt="Sarah Johnson"
+                class="w-12 h-12 rounded-full object-cover mr-4"
+              />
+              <div>
+                <h3 class="font-bold text-gray-800">Sarah Johnson</h3>
+                <p class="text-gray-600 text-sm">CEO, TechSolutions Inc.</p>
+              </div>
+            </div>
+            <p class="text-gray-600 italic">
+              "John transformed our online presence with his exceptional web
+              development skills. His attention to detail and commitment to
+              delivering on time made the entire process smooth and efficient."
+            </p>
+            <div class="flex text-yellow-400 mt-2">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+
+          <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+            <div class="flex items-center mb-4">
+              <img
+                src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80"
+                alt="Michael Brown"
+                class="w-12 h-12 rounded-full object-cover mr-4"
+              />
+              <div>
+                <h3 class="font-bold text-gray-800">Michael Brown</h3>
+                <p class="text-gray-600 text-sm">
+                  Marketing Director, GlobalBrands
+                </p>
+              </div>
+            </div>
+            <p class="text-gray-600 italic">
+              "Working with John was a game-changer for our business. He not
+              only built a beautiful website but also provided valuable insights
+              that improved our user engagement significantly."
+            </p>
+            <div class="flex text-yellow-400 mt-2">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  
+   
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+      <div class="container mx-auto px-4">
+        <div class="flex flex-col md:flex-row justify-between items-center">
+          <div class="mb-6 md:mb-0">
+            <a href="#" class="text-2xl font-bold text-white"
+              >Farhana Akter <span class="text-primary">Mukta</span></a
+            >
+            <p class="text-gray-400 mt-2">Professional Web Developer</p>
+          </div>
+
+          <div class="flex space-x-6">
+            <a
+              href="#"
+              class="text-gray-400 hover:text-white transition duration-300"
+            >
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a
+              href="#"
+              class="text-gray-400 hover:text-white transition duration-300"
+            >
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a
+              href="#"
+              class="text-gray-400 hover:text-white transition duration-300"
+            >
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a
+              href="#"
+              class="text-gray-400 hover:text-white transition duration-300"
+            >
+              <i class="fab fa-github"></i>
+            </a>
+          </div>
+        </div>
+
+        <div
+          class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400"
+        >
+          <p >©  <span id="time" class="text-2xl text-white"> </span> <span id="date" class="text-2xl text-white"></span> Dev-FarHaNa. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./js/Script.js"></script>
+  </body>
+</html>

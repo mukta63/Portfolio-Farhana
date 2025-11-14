@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>services</title>
+    <link rel="stylesheet" href="src/output.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+</head>
+
+<body class="font-poppins bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full z-10">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <!-- Logo -->
+                <a href="#" class="text-2xl font-bold text-primary">
+                    Farhana Akter<span class="text-secondary">Mukta</span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8">
+                    <a class='block text-gray-700 hover:text-primary transition duration-300' href='/'>Home</a>
+                    <a class='block text-gray-700 hover:text-primary transition duration-300'
+                        href='about.html'>About</a>
+                    <a class='block text-gray-700 hover:text-primary transition duration-300'
+                        href='portfolio.html'>Portfolio</a>
+                    <a class='block text-gray-700 hover:text-primary transition duration-300'
+                        href='service.html'>Services</a>
+                    <a class='block text-gray-700 hover:text-primary transition duration-300'
+                        href='contact.html'>Contact</a>
+                </div>
+
+                <!-- Mobile Hamburger -->
+                <button id="menu-btn" class="md:hidden text-gray-700 focus:outline-none">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden flex-col space-y-4 mt-4 bg-white shadow-md rounded-lg p-4">
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- Service Page banner -->
+
+    <section class="aboutPage mt-4 relative py-10">
+        <!-- img -->
+        <img src="./images/prtbg1.jpg" alt="./images/prtbg1.jpg"
+            class="w-full h-[300px] bg-center bg-no-repeat relative">
+
+        <!-- img -->
+        <div class="w-full py-20  absolute top-0 left-0 z-10">
+            <h3 class="text-2xl font-bold m-auto text-center text-teal-500">Its A My sarvice page </h3>
+            <p class="m-auto text-center mt-4">given my all of my Service list heres Lorem ipsum dolor sit amet
+                consectetur,
+                adipisicing elit. Delectus, aperiam. </p>
+
+        </div>
+    </section>
+
+
+    <!-- Service Page banner -->
+    <!-- Service Page -->
+    <section id="services" class="py-16 bg-gray-50 pt-24 md:pt-32">
+        <div class="container mx-auto px-4">
+            <!-- Page Title Section -->
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">My Services</h2>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+            </div>
+
+            <!-- All Service Grid Section -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center text-white mb-6">
+                        <i class="fas fa-laptop-code text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">
+                        Custom Web Development
+                    </h3>
+                    <p class="text-gray-600 mb-6">
+                        Tailored web solutions built from scratch to meet your specific
+                        business requirements and goals.
+                    </p>
+                    <ul class="text-gray-600 mb-6 space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-2"></i>
+                            <span>Responsive Design</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-2"></i>
+                            <span>Cross-browser Compatibility</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-2"></i>
+                            <span>Performance Optimization</span>
+                        </li>
+                    </ul>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-gray-800">$1,500+</span>
+                        <a href="#contact"
+                            class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-secondary transition duration-300">Order
+                            Now</a>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center text-white mb-6">
+                        <i class="fas fa-shopping-cart text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">
+                        E-commerce Solutions
+                    </h3>
+                    <p class="text-gray-600 mb-6">
+                        Complete online store development with secure payment integration
+                        and inventory management.
+                    </p>
+                    <ul class="text-gray-600 mb-6 space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-2"></i>
+                            <span>Payment Gateway Integration</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-2"></i>
+                            <span>Product Management</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-2"></i>
+                            <span>Order Tracking System</span>
+                        </li>
+                    </ul>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-gray-800">$2,500+</span>
+                        <a href="#contact"
+                            class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-secondary transition duration-300">Order
+                            Now</a>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center text-white mb-6">
+                        <i class="fas fa-mobile-alt text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">UI/UX Design</h3>
+                    <p class="text-gray-600 mb-6">
+                        User-centered design solutions that enhance user experience and
+                        drive engagement.
+                    </p>
+                    <ul class="text-gray-600 mb-6 space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-2"></i>
+                            <span>Wireframing & Prototyping</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-2"></i>
+                            <span>User Research & Testing</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-2"></i>
+                            <span>Visual Design & Branding</span>
+                        </li>
+                    </ul>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-gray-800">$1,200+</span>
+                        <a href="#contact"
+                            class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-secondary transition duration-300">Order
+                            Now</a>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center text-white mb-6">
+                        <i class="fas fa-search text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">
+                        SEO Optimization
+                    </h3>
+                    <p class="text-gray-600 mb-6">
+                        Improve your website's visibility on search engines and drive
+                        organic traffic to your business.
+                    </p>
+                    <ul class="text-gray-600 mb-6 space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-2"></i>
+                            <span>Keyword Research & Strategy</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-2"></i>
+                            <span>On-page Optimization</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-2"></i>
+                            <span>Performance Monitoring</span>
+                        </li>
+                    </ul>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-gray-800">$800+</span>
+                        <a href="#contact"
+                            class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-secondary transition duration-300">Order
+                            Now</a>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center text-white mb-6">
+                        <i class="fas fa-tools text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">
+                        Website Maintenance
+                    </h3>
+                    <p class="text-gray-600 mb-6">
+                        Ongoing support and maintenance to keep your website secure,
+                        updated, and performing optimally.
+                    </p>
+                    <ul class="text-gray-600 mb-6 space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-2"></i>
+                            <span>Regular Updates & Backups</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-2"></i>
+                            <span>Security Monitoring</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-2"></i>
+                            <span>Technical Support</span>
+                        </li>
+                    </ul>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-gray-800">$150/month</span>
+                        <a href="#contact"
+                            class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-secondary transition duration-300">Order
+                            Now</a>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center text-white mb-6">
+                        <i class="fas fa-rocket text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">
+                        Web Application Development
+                    </h3>
+                    <p class="text-gray-600 mb-6">
+                        Custom web applications with advanced functionality to streamline
+                        your business processes.
+                    </p>
+                    <ul class="text-gray-600 mb-6 space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-2"></i>
+                            <span>Custom Functionality</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-2"></i>
+                            <span>Database Integration</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-2"></i>
+                            <span>API Development</span>
+                        </li>
+                    </ul>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-gray-800">$3,000+</span>
+                        <a href="#contact"
+                            class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-secondary transition duration-300">Order
+                            Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Client Section -->
+            <div class="bg-white p-8 rounded-lg shadow-md">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">
+                    What My Clients Say
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-gray-50 p-6 rounded-lg">
+                        <div class="flex items-center mb-4">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=761&q=80"
+                                alt="Emily Wilson" class="w-12 h-12 rounded-full object-cover mr-4" />
+                            <div>
+                                <h4 class="font-bold text-gray-800">Emily Wilson</h4>
+                                <p class="text-gray-600 text-sm">
+                                    Marketing Director, InnovateCo
+                                </p>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 italic">
+                            "John delivered an exceptional e-commerce website for our
+                            company. His attention to detail and understanding of our
+                            business needs resulted in a platform that has significantly
+                            increased our online sales."
+                        </p>
+                    </div>
+
+                    <div class="bg-gray-50 p-6 rounded-lg">
+                        <div class="flex items-center mb-4">
+                            <img src="https://images.unsplash.com/photo-1599566150163-29194dcaad36?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+                                alt="David Chen" class="w-12 h-12 rounded-full object-cover mr-4" />
+                            <div>
+                                <h4 class="font-bold text-gray-800">David Chen</h4>
+                                <p class="text-gray-600 text-sm">CEO, FutureTech</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 italic">
+                            "Working with John was a fantastic experience. He transformed
+                            our complex requirements into a user-friendly web application
+                            that has streamlined our internal processes and improved
+                            efficiency."
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <a href="#" class="text-2xl font-bold text-white">Farhana Akter <span
+                            class="text-primary">Mukta</span></a>
+                    <p class="text-gray-400 mt-2">Professional Web Developer</p>
+                </div>
+
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>© <span id="time" class="text-2xl text-white"> </span> <span id="date"
+                        class="text-2xl text-white"></span> Dev-FarHaNa. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/Script.js"></script>
+</body>
+
+</html>

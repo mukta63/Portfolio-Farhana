@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="src/output.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+</head>
+
+<body class="font-poppins bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full z-10">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <!-- Logo -->
+                <a href="#" class="text-2xl font-bold text-primary">
+                    Farhana Akter<span class="text-secondary">Mukta</span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8">
+                    <a class='block text-gray-700 hover:text-primary transition duration-300' href='/'>Home</a>
+                    <a class='block text-gray-700 hover:text-primary transition duration-300'
+                        href='about.html'>About</a>
+                    <a class='block text-gray-700 hover:text-primary transition duration-300'
+                        href='portfolio.html'>Portfolio</a>
+                    <a class='block text-gray-700 hover:text-primary transition duration-300'
+                        href='service.html'>Services</a>
+                    <a class='block text-gray-700 hover:text-primary transition duration-300'
+                        href='contact.html'>Contact</a>
+                </div>
+
+                <!-- Mobile Hamburger -->
+                <button id="menu-btn" class="md:hidden text-gray-700 focus:outline-none">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden flex-col space-y-4 mt-4 bg-white shadow-md rounded-lg p-4">
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- Portfolio  Banner -->
+
+    <section class="aboutPage mt-4 relative py-10">
+        <!-- img -->
+         <img src="./images/prtbg1.jpg" alt="./images/prtbg1.jpg" class="w-full h-[300px] bg-center bg-no-repeat relative">
+             
+            <!-- img -->
+        <div class="w-full py-20  absolute top-0 left-0 z-10">
+            <h3 class="text-2xl font-bold m-auto text-center text-teal-500">Its A My Portfolio page </h3>
+            <p class="m-auto text-center mt-4">given my all of bio heres Lorem ipsum dolor sit amet consectetur,
+                adipisicing elit. Delectus, aperiam. </p>
+
+        </div>
+    </section>
+    <!-- Portfolio  Banner -->
+
+    <!-- Portfolio Page -->
+    <section id="portfolio" class="py-16 bg-white pt-24 md:pt-32">
+        <div class="container mx-auto px-4">
+            <!-- Page Title Section -->
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">My Personal Details</h2>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Personal Information -->
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">
+                      About Me
+                    </h3>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <div class="mb-4">
+                            <h4 class="font-bold text-gray-700">Full Name</h4>
+                            <p class="text-gray-600">Farhana Akter mukta</p>
+                        </div>
+                        <div class="mb-4">
+                            <h4 class="font-bold text-gray-700">Email</h4>
+                            <p class="text-gray-600">farhanaaktermukta81@gmail.com</p>
+                        </div>
+                        <div class="mb-4">
+                            <h4 class="font-bold text-gray-700">Phone</h4>
+                            <p class="text-gray-600">+01635603020</p>
+                        </div>
+                        <div class="mb-4">
+                            <h4 class="font-bold text-gray-700">Location</h4>
+                            <p class="text-gray-600">24/C North Badda Dhaka</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-700">Languages</h4>
+                            <p class="text-gray-600">English, Bangla</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Educational Information -->
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">Education</h3>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <div class="mb-6">
+                            <h4 class="font-bold text-gray-700">
+                                Bachelor of Science in Microbiology
+                            </h4>
+                            <p class="text-primary mb-1">Stamford University</p>
+                            <p class="text-gray-600 text-sm">2025 running</p>
+                        </div>
+                        <div class="mb-6">
+                            <h4 class="font-bold text-gray-700">
+                                Bachelor of Information Technology
+                            </h4>
+                            <p class="text-primary mb-1">Creative</p>
+                            <p class="text-gray-600 text-sm">2017 - 2022</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-700">
+                                Web Development Certification
+                            </h4>
+                            <p class="text-primary mb-1">FreeCodeCamp</p>
+                            <p class="text-gray-600 text-sm">2023</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Educational Information -->
+
+
+                <!-- Special Skills -->
+
+                <!-- Modal Start -->
+
+                <!-- Open the modal using ID.showModal() method -->
+                <button class="btn" onclick="my_modal_5.showModal()">see the my training details</button>
+                <dialog id="my_modal_5" class="modal modal-bottom sm:modal-middle">
+                    <div class="modal-box">
+                  <!--  -->
+                        <div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">
+                        Training & Certifications
+                    </h3>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <div class="mb-6">
+                            <h4 class="font-bold text-gray-700">
+                                Advanced JavaScript Concepts
+                            </h4>
+                            <p class="text-primary mb-1">Udemy</p>
+                            <p class="text-gray-600 text-sm">2024</p>
+                        </div>
+                        <div class="mb-6">
+                            <h4 class="font-bold text-gray-700">
+                                React & Redux Certification
+                            </h4>
+                            <p class="text-primary mb-1">Creative It</p>
+                            <p class="text-gray-600 text-sm">2024</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-700">
+                                Agile Development Methodology
+                            </h4>
+                            <p class="text-primary mb-1">Scrum Alliance</p>
+                            <p class="text-gray-600 text-sm">2018</p>
+                        </div>
+                    </div>
+                    
+                </div>
+                
+                        <div class="modal-action">
+                            <form method="dialog">
+                                <!-- if there is a button in form, it will close the modal -->
+                                <button class="btn">Close</button>
+                            </form>
+                        </div>
+                    </div>
+                </dialog>
+
+                <!-- Modal end -->
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">
+                        Special Skills
+                    </h3>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li>Responsive Web Design</li>
+                            <li>Frontend Frameworks (React, Vue, Angular)</li>
+                            <li>Backend Development (Node.js, Express)</li>
+                            <li>Database Management (MongoDB, MySQL)</li>
+                            <li>UI/UX Design Principles</li>
+                            <li>SEO Optimization</li>
+                            <li>Performance Optimization</li>
+                            <li>Cross-browser Compatibility</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Training Information -->
+                
+            </div>
+
+            <!-- Working Experience -->
+            <div class="mt-12">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">
+                    Working Experience
+                </h3>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                    <div class="mb-8">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="font-bold text-gray-700 text-lg">
+                                Senior Web Developer
+                            </h4>
+                            <span class="bg-primary text-white text-sm px-3 py-1 rounded-full">2024 - Present</span>
+                        </div>
+                        <p class="text-primary mb-2">innofast Lem.</p>
+                        <p class="text-gray-600">
+                            Leading a team of developers in creating complex web
+                            applications for enterprise clients. Implementing modern
+                            development practices and mentoring junior developers.
+                        </p>
+                    </div>
+
+                    <div class="mb-8">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="font-bold text-gray-700 text-lg">Web Developer</h4>
+                            <span class="bg-secondary text-white text-sm px-3 py-1 rounded-full">2023 </span>
+                        </div>
+                        <p class="text-primary mb-2">Digital Innovations Agency</p>
+                        <p class="text-gray-600">
+                            Developed responsive websites and web applications for various
+                            clients. Collaborated with designers to implement pixel-perfect
+                            UI designs.
+                        </p>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="font-bold text-gray-700 text-lg">
+                                Junior Web Developer
+                            </h4>
+                            <span class="bg-accent text-white text-sm px-3 py-1 rounded-full">2023 </span>
+                        </div>
+                        <p class="text-primary mb-2">StartUp Ventures</p>
+                        <p class="text-gray-600">
+                            Assisted in developing and maintaining company websites. Gained
+                            experience in frontend and backend development technologies.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <a href="#" class="text-2xl font-bold text-white">Farhana Akter <span
+                            class="text-primary">Mukta</span></a>
+                    <p class="text-gray-400 mt-2">Professional Web Developer</p>
+                </div>
+
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>© <span id="time" class="text-2xl text-white"> </span> <span id="date"
+                        class="text-2xl text-white"></span> Dev-FarHaNa. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/Script.js"></script>
+</body>
+
+</html>
